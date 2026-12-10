@@ -11,3 +11,7 @@ module top_module (
   assign out = {{5{~a}} ^ bus, {5{~b}} ^ bus, {5{~c}} ^ bus, {5{~d}} ^ bus, {5{~e}} ^ bus};
 
 endmodule
+
+
+//TODO fix me
+//FIXME mama
